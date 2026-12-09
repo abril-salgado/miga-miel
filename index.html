@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Miga & Miel - Panadería artesanal">
+    <title>Miga & Miel | Panadería Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="#inicio" class="logo">Miga <span>&</span> Miel.</a>
+        <div class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#precios">Precios</a>
+            <a href="#ubicacion">Ubicación</a>
+        </div>
+        <a href="#carrito" class="cart-link">
+            Mi carrito (<span id="cart-count">0</span>)
+        </a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="eyebrow">PANADERÍA ARTESANAL</span>
+            <h1>Pequeños momentos, <span>grandes sabores.</span></h1>
+            <p>
+                Panes, medialunas y pastelería elaborados artesanalmente
+                para acompañar tus mejores momentos.
+            </p>
+            <a href="#productos" class="button">Descubrí nuestros productos</a>
+        </div>
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85"
+                alt="Pan artesanal recién horneado">
+        </div>
+    </section>
+
+    <section class="features">
+        <div>✳ Elaboración artesanal</div>
+        <div>✳ Ingredientes seleccionados</div>
+        <div>✳ Productos frescos</div>
+    </section>
+
+    <section class="section" id="productos">
+        <div class="section-heading">
+            <span class="eyebrow">NUESTRO CATÁLOGO</span>
+            <h2>Recién salido del horno</h2>
+            <p>Elegí tus favoritos y agregalos al carrito.</p>
+        </div>
+
+        <div class="products-grid">
+
+            <article class="product-card">
+                <img
+                    src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85"
+                    alt="Medialunas artesanales">
+                <div class="product-info">
+                    <span class="category">PANADERÍA</span>
+                    <h3>Medialunas</h3>
+                    <p>Suaves, doradas y recién horneadas.</p>
+                    <strong class="product-price" data-price="medialunas"></strong>
+                    <button class="add-button" data-add="medialunas">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img
+                    src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"
+                    alt="Pan de masa madre artesanal">
+                <div class="product-info">
+                    <span class="category">PANES</span>
+                    <h3>Pan de masa madre</h3>
+                    <p>Fermentación lenta y corteza crocante.</p>
+                    <strong class="product-price" data-price="masaMadre"></strong>
+                    <button class="add-button" data-add="masaMadre">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img
+                    src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85"
+                    alt="Rolls de canela">
+                <div class="product-info">
+                    <span class="category">PASTELERÍA</span>
+                    <h3>Rolls de canela</h3>
+                    <p>Esponjosos, dulces y aromáticos.</p>
+                    <strong class="product-price" data-price="rolls"></strong>
+                    <button class="add-button" data-add="rolls">
+                        Agregar al carrito
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="about-section" id="nosotros">
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=1000&q=85"
+                alt="Preparación artesanal de panadería">
+        </div>
+        <div class="about-content">
+            <span class="eyebrow">NUESTRA ESENCIA</span>
+            <h2>Lo artesanal se siente en cada detalle.</h2>
+            <p>
+                En Miga & Miel creemos que las cosas buenas llevan tiempo.
+                Cuidamos cada etapa de elaboración, desde la selección
+                de los ingredientes hasta el momento en que nuestros
+                productos llegan a tu mesa.
+            </p>
+            <a href="#contacto" class="text-link">Conocé más sobre nosotros →</a>
+        </div>
+    </section>
+
+    <section class="section" id="precios">
+        <div class="section-heading">
+            <span class="eyebrow">NUESTROS PRECIOS</span>
+            <h2>Algo rico para cada momento</h2>
+            <p>Agregá tus productos favoritos directamente desde esta lista.</p>
+        </div>
+        <div class="price-list" id="priceList"></div>
+        <p class="demo-note">Precios ilustrativos en pesos argentinos.</p>
+    </section>
+
+    <section class="cart-section" id="carrito">
+        <div class="section-heading">
+            <span class="eyebrow">TU PEDIDO</span>
+            <h2>Mi carrito</h2>
+            <p>Revisá tu pedido antes de enviarlo.</p>
+        </div>
+
+        <div class="cart-container">
+            <div id="cart-items">
+                <p class="empty-cart">Tu carrito está vacío. ¡Elegí algo rico!</p>
+            </div>
+
+            <div class="cart-summary">
+                <div class="total-row">
+                    <span>Total del pedido</span>
+                    <strong id="cart-total">$0</strong>
+                </div>
+                <button id="whatsapp-button" class="button checkout-button" disabled>
+                    Finalizar pedido por WhatsApp
+                </button>
+                <button id="clear-cart" class="clear-button" disabled>
+                    Vaciar carrito
+                </button>
+                <p class="demo-note">
+                    El pedido se enviará por WhatsApp para confirmar disponibilidad.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reviews-section">
+        <div class="section-heading">
+            <span class="eyebrow">LO QUE DICEN</span>
+            <h2>Experiencias para compartir</h2>
+        </div>
+
+        <div class="reviews-grid">
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>“Las medialunas son increíbles. Siempre vuelvo por más.”</p>
+                <strong>María G.</strong>
+            </article>
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>“Excelente calidad y atención. Todo recién hecho.”</p>
+                <strong>Lucía R.</strong>
+            </article>
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>“El pan de masa madre es riquísimo.”</p>
+                <strong>Tomás P.</strong>
+            </article>
+        </div>
+        <p class="demo-note">Reseñas ficticias para la demostración.</p>
+    </section>
+
+    <section class="location-section" id="ubicacion">
+        <div>
+            <span class="eyebrow">VENÍ A VISITARNOS</span>
+            <h2>Estamos en Buenos Aires.</h2>
+            <p><strong>Av. Corrientes 2345, CABA</strong></p>
+            <p>Dirección ficticia utilizada para este proyecto.</p>
+            <a class="button"
+               href="https://www.google.com/maps/search/?api=1&query=Av.+Corrientes+2345+Buenos+Aires"
+               target="_blank" rel="noopener noreferrer">
+                Cómo llegar
+            </a>
+        </div>
+        <div class="map-container">
+            <iframe
+                title="Mapa de ubicación de Miga y Miel"
+                src="https://www.google.com/maps?q=Av.+Corrientes+2345,+Buenos+Aires&output=embed"
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+        <span class="eyebrow">ESTAMOS PARA VOS</span>
+        <h2>Tu próximo momento favorito empieza acá.</h2>
+        <p>Contactanos y hacé tu pedido.</p>
+        <a class="button"
+           href="https://wa.me/5491100000000"
+           target="_blank" rel="noopener noreferrer">
+            Contactar por WhatsApp
+        </a>
+        <p class="demo-note">Número de ejemplo. Reemplazar por uno real.</p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#inicio" class="logo">Miga <span>&</span> Miel.</a>
+    <p>Panadería artesanal · Buenos Aires</p>
+    <p class="copyright">© 2026 Miga & Miel · Proyecto demostrativo</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
